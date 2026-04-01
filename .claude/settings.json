@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(claude --dangerously-skip-permissions --help)",
+      "Bash(curl -s \"https://raw.githubusercontent.com/TerryLiang9/hello-agents/main/docs/chapter9/%E7%AC%AC%E4%B9%9D%E7%AB%A0%20%E4%B8%8A%E4%B8%8B%E6%96%87%E5%B7%A5%E7%A8%8B.md\")",
+      "Bash(curl -L \"https://raw.githubusercontent.com/TerryLiang9/hello-agents/main/docs/chapter9/%E7%AC%AC%E4%B9%9D%E7%AB%A0%20%E4%B8%8A%E4%B8%8B%E6%96%87%E5%B7%A5%E7%A8%8B.md\")",
+      "Bash(gh repo:*)",
+      "Bash(rm -rf src/.git)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
